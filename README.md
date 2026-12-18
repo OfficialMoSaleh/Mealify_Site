@@ -1,10 +1,45 @@
-# Mealify_Site
+<div align="center">
 
-## Route_Frontend_Tasks-C43-
+# Mealify
 
-# Topics
-- html5
-- css3
-- light & dark mode
+**Restaurant landing page with menu, chefs and gallery.**
 
-![preview img](/Prev_Img.png)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-open_site-2ea44f?style=for-the-badge)](https://officialmosaleh.github.io/Mealify_Site/)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+</div>
+
+![Mealify preview](Prev_Img.png)
+
+## Features
+
+- Menu, chefs and gallery sections
+- Light and dark mode
+- Responsive layout
+
+## Project structure
+
+```text
+Mealify_Site/
+├── css/        # Stylesheets
+├── images/     # Images
+├── index.html  # Entry page
+└── README.md   # Project documentation
+```
+
+## Getting started
+
+No build step is needed. Open `index.html` in a browser or visit the [live demo](https://officialmosaleh.github.io/Mealify_Site/).
+
+## Deployment
+
+Hosted on GitHub Pages.
+
+## Author
+
+**Muhammad Saleh** - Full-Stack Developer, Cairo, Egypt
+
+[Portfolio](https://www.muhammadsaleh.site) · [LinkedIn](https://www.linkedin.com/in/muhammadmahfouz/) · [GitHub](https://github.com/OfficialMoSaleh)
+
+Open to full-time roles and freelance projects.
